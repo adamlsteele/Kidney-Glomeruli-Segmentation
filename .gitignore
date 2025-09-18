@@ -1,0 +1,17 @@
+*.keras
+*.DS_Store
+
+data/KidneyFiles.csv
+data/testing_patch_images/
+data/testing_patch_masks/
+data/training_patch_images/
+data/training_patch_masks/
+data/validation_patch_images/
+data/validation_patch_masks/
+data/images/
+data/masks/
+
+__pycache__/
+*.pyc
+.vscode/
+.venv/
